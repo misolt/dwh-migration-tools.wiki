@@ -1,6 +1,10 @@
+### Overview
+
 This guide covers the simplest case of using DWH Dumper for Snowflake.
 
 Data will be collected using the `snowflake-lite` connector. This is a standalone connector, meaning that no other connector needs to be used with it.
+
+### Guide steps
 
 1. Start with the following command template (copy it into an editor):
 
