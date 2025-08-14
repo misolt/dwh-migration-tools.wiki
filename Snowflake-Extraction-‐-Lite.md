@@ -30,4 +30,5 @@ EXECUTABLE \
 `PRIVATE_KEY_PATH` - The path to the RSA private key used for authentication.
 
 `PRIVATE_KEY_PASSWORD` - The password that was used when creating the RSA private key. It is required only if the private key is encrypted.
-Run the command
+
+3. Run the command. When it completes, this scenario is done and you will have successfully extracted data using the `snowflake-lite` connector.
